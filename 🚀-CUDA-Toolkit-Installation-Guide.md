@@ -1,20 +1,3 @@
-# 🚀 CUDA Toolkit Installation Guide
-
-<div align="center">
-  <img src="https://img.shields.io/badge/CUDA-12.6-brightgreen?style=for-the-badge" alt="CUDA Version">
-  <img src="https://img.shields.io/badge/Platform-Linux%20|%20Windows-blue?style=for-the-badge" alt="Platform">
-  <img src="https://img.shields.io/badge/License-MIT-yellowgreen?style=for-the-badge" alt="License">
-</div>
-
-<p align="center">
-  <a href="#prerequisites">Prerequisites</a> •  <a href="#installation">Installation</a> •
-  <a href="#verification">Verification</a> •
-  <a href="#troubleshooting">Troubleshooting</a> •
-  <a href="#advanced-configuration">Advanced</a>
-</p>
-
----
-
 ## 🎯 Prerequisites
 
 <details><summary>Hardware Requirements</summary>
@@ -210,16 +193,5 @@ sudo nvidia-smi -ac 5001,1590
 - [🎓 CUDA Training](https://developer.nvidia.com/cuda-training)
 - [💻 Sample Projects](https://github.com/NVIDIA/cuda-samples)
 - [🗣️ Developer Forums](https://forums.developer.nvidia.com/c/gpu-programming-and-driver-model/cuda/)
-
----
-
-<div align="center">
-
-### 🌟 Support & Community
-[![Forum](https://img.shields.io/badge/-Forum-brightgreen?style=for-the-badge)](https://forums.developer.nvidia.com/)
-[![Issues](https://img.shields.io/badge/-Issues-orange?style=for-the-badge)](https://developer.nvidia.com/cuda-toolkit-bugfix-updates)
-[![Documentation](https://img.shields.io/badge/-Documentation-blue?style=for-the-badge)](https://docs.nvidia.com/cuda/)
-
-</div>
 
 ---
