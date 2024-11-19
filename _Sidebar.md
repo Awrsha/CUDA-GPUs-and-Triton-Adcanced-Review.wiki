@@ -7,7 +7,7 @@
 
 [✨ CUDA API Overview: cuBLAS, cuDNN, cuBLASmp](https://github.com/Awrsha/CUDA-GPUs-and-Triton-Adcanced-Review/wiki/%E2%9C%A8-CUDA-API-Overview:-cuBLAS,-cuDNN,-cuBLASmp)
 
-[💫 Faster Matmul](./Faster-Matmul.md)
+[💫 Faster Matmul](https://github.com/Awrsha/CUDA-GPUs-and-Triton-Adcanced-Review/wiki/%F0%9F%92%AB-Faster-Matmul)
 
 [🚀 Advanced CUDA Programming & GPU Architecture](./Advanced-CUDA-Programming.md)
 
